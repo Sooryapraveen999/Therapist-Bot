@@ -1,0 +1,33 @@
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+
+# Python virtual environment
+venv/
+.venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Test and cache files
+.pytest_cache/
+.coverage
+
+# Local data and databases
+chroma_data/
+data/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.DS_Store

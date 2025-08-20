@@ -1,0 +1,28 @@
+# Core application
+fastapi
+uvicorn[standard]
+anthropic
+httpx
+pydantic
+pydantic-settings
+python-dotenv
+structlog
+slowapi
+
+# Testing
+pytest
+pytest-asyncio
+
+# Database & RAG
+sqlalchemy
+chromadb
+
+# ML & Embeddings
+# Pin PyTorch to the smaller CPU-only version before sentence-transformers
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+torchaudio
+
+sentence-transformers
+numpy
